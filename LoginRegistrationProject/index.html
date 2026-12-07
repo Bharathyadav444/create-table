@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Login & Registration</title>
+    
+</head>
+<body>
+
+
+<div class="container">
+
+<form>
+
+<div class="form-Box">
+<h2 >Login form</h2>
+     
+        <label for ="Username">Username:</label>
+        <input type="text" id="name"
+                   placeholder="Name">
+
+         <br><br>
+
+        <label for ="password">password:</label>                     
+        <input type="password" id="password"
+               placeholder="Password" required>
+
+        <br><br>
+
+        <button type="submit">
+            Login
+           
+        </button>
+
+
+
+        <p>
+            Don't have an account?
+            <a href="#" onclick="showRegister()">
+                Register
+            </a>
+        </p>
+
+    </form>
+
+    </div>
+
+
+    <!-------------registration form--------------->
+
+    <form id="registerfrom">
+<div class="form-Box">
+
+<h2>Registration</h2>
+
+    <input type="text" id="registername"
+                   placeholder="  Enter Full Name">
+
+    <br><br> 
+
+    <input type="email" id="registerEmail"
+                   placeholder="  Enter email">
+
+
+
+    <br><br>            
+
+    <input type="Password" id="registerPassword"
+        placeholder="  create Password"> 
+
+
+    <br><br>
+        
+        
+    <input type="Password" id="confirmPassword"
+    placeholder="  comfirm Password">  
+        
+    <br><br>  
+      
+        <button type="submit">
+           Register
+           
+        </button>
+
+
+
+        <p>
+            Already have an account?
+            <a href="#" onclick="showLogin()">
+                Login
+            </a>
+        </p>
+
+
+    </form>
+
+    
+</div>
+    
+
+ </div>
+
+
+
+</body>
+</html>
